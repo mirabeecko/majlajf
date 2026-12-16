@@ -1,6 +1,6 @@
 {
   "schema": "majlajf-traffic/v1",
-  "updated_at": "2026-12-16T18:56:13+01:00",
+  "updated_at": "2026-12-16T18:58:09+01:00",
   "windows": {
     "overview_days": 30,
     "short_days": 7
@@ -8,81 +8,1028 @@
   "source": "GA4 Data API",
   "sites": [
     {
-      "domain": "dousa-elektro.cz",
-      "name": "dousa-elektro.cz",
-      "property_id": "535620018",
-      "category": "ecommerce",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "domain": "kauzatjkrupka.cz",
-      "name": "kauzatjkrupka.cz",
-      "property_id": "549124961",
-      "category": "content",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "domain": "live-vet.cz",
       "name": "live-vet.cz",
       "property_id": "552474189",
       "category": "service",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "domain": "mestokrupka.vercel.app",
-      "name": "Město Krupka (mestoweb)",
-      "property_id": "547065994",
-      "category": "content",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "domain": "mirabee.cz",
-      "name": "mirabee.cz",
-      "property_id": "222057102",
-      "category": "leadgen",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "domain": "ninja-tyden.cz",
-      "name": "Ninja Týden",
-      "property_id": "539768933",
-      "category": "leadgen",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "domain": "sheskates.cz",
-      "name": "SheSkates",
-      "property_id": "540216883",
-      "category": "ecommerce",
-      "error": "HTTP Error 403: Forbidden"
+      "overview": {
+        "sessions": 163,
+        "totalUsers": 138,
+        "newUsers": 140,
+        "bounceRate": 0.5214723926380368,
+        "avgSessionDuration": 103.96056911656443,
+        "pageViews": 348,
+        "conversions": 3.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 67,
+        "totalUsers": 56,
+        "pageViews": 132,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261116",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 4,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261117",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 3,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261118",
+          "sessions": 9,
+          "users": 7,
+          "pageViews": 17,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261119",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261120",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 3,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261121",
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 12,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261122",
+          "sessions": 5,
+          "users": 4,
+          "pageViews": 25,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261123",
+          "sessions": 9,
+          "users": 5,
+          "pageViews": 28,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261124",
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 11,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 5,
+          "users": 4,
+          "pageViews": 15,
+          "conversions": 3.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 6,
+          "users": 5,
+          "pageViews": 13,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261127",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 7,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261128",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261129",
+          "sessions": 7,
+          "users": 7,
+          "pageViews": 14,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261130",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261201",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261202",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 6,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261203",
+          "sessions": 7,
+          "users": 7,
+          "pageViews": 10,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261204",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 3,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261205",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 8,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261206",
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 6,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261207",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 10,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261208",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 8,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261209",
+          "sessions": 19,
+          "users": 19,
+          "pageViews": 20,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261210",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 19,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261211",
+          "sessions": 6,
+          "users": 5,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261212",
+          "sessions": 6,
+          "users": 4,
+          "pageViews": 10,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261213",
+          "sessions": 7,
+          "users": 6,
+          "pageViews": 10,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261214",
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 13,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261215",
+          "sessions": 10,
+          "users": 8,
+          "pageViews": 42,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261216",
+          "sessions": 10,
+          "users": 9,
+          "pageViews": 13,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Organic Search",
+          "sessions": 82,
+          "users": 62
+        },
+        {
+          "channel": "Direct",
+          "sessions": 57,
+          "users": 56
+        },
+        {
+          "channel": "AI Assistant",
+          "sessions": 24,
+          "users": 20
+        },
+        {
+          "channel": "Unassigned",
+          "sessions": 1,
+          "users": 1
+        }
+      ]
     },
     {
       "domain": "tjkrupka.cz",
       "name": "TJ Krupka",
       "property_id": "511361257",
       "category": "content",
-      "error": "HTTP Error 403: Forbidden"
+      "overview": {
+        "sessions": 55,
+        "totalUsers": 49,
+        "newUsers": 47,
+        "bounceRate": 0.5636363636363636,
+        "avgSessionDuration": 103.9357678,
+        "pageViews": 100,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 7,
+        "totalUsers": 5,
+        "pageViews": 7,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261116",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261117",
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261119",
+          "sessions": 7,
+          "users": 6,
+          "pageViews": 20,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261120",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261121",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261122",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261123",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261124",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 4,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261129",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261130",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 27,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261201",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261202",
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 6,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261203",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 3,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261206",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261207",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261208",
+          "sessions": 4,
+          "users": 3,
+          "pageViews": 7,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261211",
+          "sessions": 3,
+          "users": 1,
+          "pageViews": 3,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261212",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261214",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261215",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 39,
+          "users": 37
+        },
+        {
+          "channel": "Organic Search",
+          "sessions": 12,
+          "users": 8
+        },
+        {
+          "channel": "AI Assistant",
+          "sessions": 2,
+          "users": 2
+        },
+        {
+          "channel": "Organic Social",
+          "sessions": 1,
+          "users": 1
+        },
+        {
+          "channel": "Referral",
+          "sessions": 1,
+          "users": 1
+        }
+      ]
     },
     {
       "domain": "webdo24.cz",
       "name": "WebDo24",
       "property_id": "530284583",
       "category": "leadgen",
-      "error": "HTTP Error 403: Forbidden"
+      "overview": {
+        "sessions": 26,
+        "totalUsers": 26,
+        "newUsers": 24,
+        "bounceRate": 0.7307692307692307,
+        "avgSessionDuration": 2.605468076923077,
+        "pageViews": 24,
+        "conversions": 4.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 7,
+        "totalUsers": 7,
+        "pageViews": 7,
+        "conversions": 2.0
+      },
+      "daily": [
+        {
+          "date": "20261117",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261120",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 0,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 0,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261127",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261128",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261129",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261130",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261201",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261202",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 3,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261203",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261208",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 3,
+          "conversions": 2.0
+        },
+        {
+          "date": "20261209",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 2.0
+        },
+        {
+          "date": "20261210",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261211",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261212",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261213",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261216",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 22,
+          "users": 22
+        },
+        {
+          "channel": "Organic Search",
+          "sessions": 2,
+          "users": 2
+        },
+        {
+          "channel": "Unassigned",
+          "sessions": 2,
+          "users": 2
+        }
+      ]
+    },
+    {
+      "domain": "mirabee.cz",
+      "name": "mirabee.cz",
+      "property_id": "222057102",
+      "category": "leadgen",
+      "overview": {
+        "sessions": 21,
+        "totalUsers": 21,
+        "newUsers": 20,
+        "bounceRate": 1.0,
+        "avgSessionDuration": 1.6933442857142855,
+        "pageViews": 20,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 3,
+        "totalUsers": 3,
+        "pageViews": 3,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261118",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261122",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261123",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261127",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 0,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261201",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261204",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261205",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261207",
+          "sessions": 8,
+          "users": 8,
+          "pageViews": 8,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261208",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261210",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261214",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261215",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 19,
+          "users": 19
+        },
+        {
+          "channel": "Referral",
+          "sessions": 1,
+          "users": 1
+        },
+        {
+          "channel": "Unassigned",
+          "sessions": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "domain": "ninja-tyden.cz",
+      "name": "Ninja Týden",
+      "property_id": "539768933",
+      "category": "leadgen",
+      "overview": {
+        "sessions": 6,
+        "totalUsers": 6,
+        "newUsers": 6,
+        "bounceRate": 1.0,
+        "avgSessionDuration": 0.0,
+        "pageViews": 6,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261128",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261207",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 5,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 6,
+          "users": 6
+        }
+      ]
+    },
+    {
+      "domain": "sheskates.cz",
+      "name": "SheSkates",
+      "property_id": "540216883",
+      "category": "ecommerce",
+      "overview": {
+        "sessions": 3,
+        "totalUsers": 3,
+        "newUsers": 3,
+        "bounceRate": 0.3333333333333333,
+        "avgSessionDuration": 2.737705666666667,
+        "pageViews": 5,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261121",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 3,
+          "users": 3
+        }
+      ]
     },
     {
       "domain": "webybudoucnosti.cz",
       "name": "webybudoucnosti.cz",
       "property_id": "552512090",
       "category": "leadgen",
-      "error": "HTTP Error 403: Forbidden"
+      "overview": {
+        "sessions": 3,
+        "totalUsers": 3,
+        "newUsers": 3,
+        "bounceRate": 1.0,
+        "avgSessionDuration": 0.849497,
+        "pageViews": 3,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261121",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 3,
+          "users": 3
+        }
+      ]
+    },
+    {
+      "domain": "mestokrupka.vercel.app",
+      "name": "Město Krupka (mestoweb)",
+      "property_id": "547065994",
+      "category": "content",
+      "overview": {
+        "sessions": 2,
+        "totalUsers": 2,
+        "newUsers": 2,
+        "bounceRate": 0.5,
+        "avgSessionDuration": 47.989008,
+        "pageViews": 6,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 1,
+        "totalUsers": 1,
+        "pageViews": 5,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261205",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261211",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 5,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 1,
+          "users": 1
+        },
+        {
+          "channel": "Organic Social",
+          "sessions": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
+      "domain": "dousa-elektro.cz",
+      "name": "dousa-elektro.cz",
+      "property_id": "535620018",
+      "category": "ecommerce",
+      "overview": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "newUsers": 0,
+        "bounceRate": 0.0,
+        "avgSessionDuration": 0.0,
+        "pageViews": 0,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [],
+      "sources": []
+    },
+    {
+      "domain": "kauzatjkrupka.cz",
+      "name": "kauzatjkrupka.cz",
+      "property_id": "549124961",
+      "category": "content",
+      "overview": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "newUsers": 0,
+        "bounceRate": 0.0,
+        "avgSessionDuration": 0.0,
+        "pageViews": 0,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [],
+      "sources": []
     },
     {
       "domain": "webyprobyznys.cz",
       "name": "webyprobyznys.cz",
       "property_id": "552768005",
       "category": "leadgen",
-      "error": "HTTP Error 403: Forbidden"
+      "overview": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "newUsers": 0,
+        "bounceRate": 0.0,
+        "avgSessionDuration": 0.0,
+        "pageViews": 0,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [],
+      "sources": []
     }
   ]
 }
