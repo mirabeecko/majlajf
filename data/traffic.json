@@ -1,6 +1,6 @@
 {
   "schema": "majlajf-traffic/v1",
-  "updated_at": "2026-12-17T08:13:00+01:00",
+  "updated_at": "2026-12-18T08:10:58+01:00",
   "windows": {
     "overview_days": 30,
     "short_days": 7
@@ -13,29 +13,22 @@
       "property_id": "552474189",
       "category": "service",
       "overview": {
-        "sessions": 163,
-        "totalUsers": 139,
-        "newUsers": 141,
-        "bounceRate": 0.5153374233128835,
-        "avgSessionDuration": 105.48287973619631,
-        "pageViews": 350,
+        "sessions": 167,
+        "totalUsers": 142,
+        "newUsers": 144,
+        "bounceRate": 0.5149700598802395,
+        "avgSessionDuration": 120.36772181437125,
+        "pageViews": 358,
         "conversions": 3.0,
         "revenue": 0.0
       },
       "last7": {
         "sessions": 51,
-        "totalUsers": 40,
-        "pageViews": 118,
+        "totalUsers": 39,
+        "pageViews": 110,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261117",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 3,
-          "conversions": 0.0
-        },
         {
           "date": "20261118",
           "sessions": 9,
@@ -241,9 +234,9 @@
         },
         {
           "date": "20261217",
-          "sessions": 2,
-          "users": 2,
-          "pageViews": 4,
+          "sessions": 7,
+          "users": 6,
+          "pageViews": 15,
           "conversions": 0.0
         }
       ],
@@ -255,18 +248,13 @@
         },
         {
           "channel": "Direct",
-          "sessions": 56,
-          "users": 55
+          "sessions": 60,
+          "users": 58
         },
         {
           "channel": "AI Assistant",
           "sessions": 23,
           "users": 20
-        },
-        {
-          "channel": "Unassigned",
-          "sessions": 1,
-          "users": 1
         }
       ]
     },
@@ -276,19 +264,19 @@
       "property_id": "561840336",
       "category": "leadgen",
       "overview": {
-        "sessions": 75,
-        "totalUsers": 69,
-        "newUsers": 74,
-        "bounceRate": 0.8133333333333334,
-        "avgSessionDuration": 104.41837788,
-        "pageViews": 90,
+        "sessions": 76,
+        "totalUsers": 70,
+        "newUsers": 75,
+        "bounceRate": 0.8157894736842105,
+        "avgSessionDuration": 103.08281735526315,
+        "pageViews": 91,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 3,
-        "totalUsers": 3,
-        "pageViews": 4,
+        "sessions": 4,
+        "totalUsers": 4,
+        "pageViews": 5,
         "conversions": 0.0
       },
       "daily": [
@@ -410,13 +398,20 @@
           "users": 1,
           "pageViews": 1,
           "conversions": 0.0
+        },
+        {
+          "date": "20261217",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 70,
-          "users": 68
+          "sessions": 71,
+          "users": 69
         },
         {
           "channel": "Referral",
@@ -436,29 +431,22 @@
       "property_id": "511361257",
       "category": "content",
       "overview": {
-        "sessions": 56,
-        "totalUsers": 50,
-        "newUsers": 48,
-        "bounceRate": 0.5714285714285714,
-        "avgSessionDuration": 102.25672516071428,
-        "pageViews": 101,
+        "sessions": 53,
+        "totalUsers": 47,
+        "newUsers": 45,
+        "bounceRate": 0.5660377358490566,
+        "avgSessionDuration": 105.40757862264151,
+        "pageViews": 97,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 9,
-        "totalUsers": 7,
-        "pageViews": 9,
+        "sessions": 10,
+        "totalUsers": 8,
+        "pageViews": 10,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261117",
-          "sessions": 4,
-          "users": 4,
-          "pageViews": 5,
-          "conversions": 0.0
-        },
         {
           "date": "20261119",
           "sessions": 7,
@@ -598,13 +586,20 @@
           "users": 2,
           "pageViews": 2,
           "conversions": 0.0
+        },
+        {
+          "date": "20261217",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 40,
-          "users": 38
+          "sessions": 37,
+          "users": 35
         },
         {
           "channel": "Organic Search",
@@ -634,12 +629,12 @@
       "property_id": "530284583",
       "category": "leadgen",
       "overview": {
-        "sessions": 26,
-        "totalUsers": 26,
-        "newUsers": 24,
-        "bounceRate": 0.7307692307692307,
-        "avgSessionDuration": 2.605468076923077,
-        "pageViews": 24,
+        "sessions": 25,
+        "totalUsers": 25,
+        "newUsers": 23,
+        "bounceRate": 0.72,
+        "avgSessionDuration": 2.5279233199999998,
+        "pageViews": 23,
         "conversions": 4.0,
         "revenue": 0.0
       },
@@ -650,13 +645,6 @@
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261117",
-          "sessions": 2,
-          "users": 2,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
         {
           "date": "20261120",
           "sessions": 1,
@@ -768,13 +756,20 @@
           "users": 1,
           "pageViews": 1,
           "conversions": 0.0
+        },
+        {
+          "date": "20261218",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 22,
-          "users": 22
+          "sessions": 21,
+          "users": 21
         },
         {
           "channel": "Organic Search",
@@ -804,9 +799,9 @@
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 3,
-        "totalUsers": 3,
-        "pageViews": 3,
+        "sessions": 2,
+        "totalUsers": 2,
+        "pageViews": 2,
         "conversions": 0.0
       },
       "daily": [
@@ -1025,6 +1020,58 @@
       ]
     },
     {
+      "domain": "webybudoucnosti.cz",
+      "name": "webybudoucnosti.cz",
+      "property_id": "552512090",
+      "category": "leadgen",
+      "overview": {
+        "sessions": 3,
+        "totalUsers": 3,
+        "newUsers": 3,
+        "bounceRate": 1.0,
+        "avgSessionDuration": 0.849497,
+        "pageViews": 3,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261121",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 3,
+          "users": 3
+        }
+      ]
+    },
+    {
       "domain": "mestokrupka.vercel.app",
       "name": "Město Krupka (mestoweb)",
       "property_id": "547065994",
@@ -1073,13 +1120,6 @@
           "users": 1
         }
       ]
-    },
-    {
-      "domain": "webybudoucnosti.cz",
-      "name": "webybudoucnosti.cz",
-      "property_id": "552512090",
-      "category": "leadgen",
-      "error": "The read operation timed out"
     },
     {
       "domain": "dousa-elektro.cz",
