@@ -1,6 +1,6 @@
 {
   "schema": "majlajf-traffic/v1",
-  "updated_at": "2026-12-19T08:10:40+01:00",
+  "updated_at": "2026-12-20T08:10:52+01:00",
   "windows": {
     "overview_days": 30,
     "short_days": 7
@@ -13,29 +13,22 @@
       "property_id": "552474189",
       "category": "service",
       "overview": {
-        "sessions": 164,
+        "sessions": 166,
         "totalUsers": 141,
         "newUsers": 142,
-        "bounceRate": 0.5182926829268293,
-        "avgSessionDuration": 117.97371181707318,
-        "pageViews": 349,
+        "bounceRate": 0.5120481927710844,
+        "avgSessionDuration": 116.69421270481928,
+        "pageViews": 352,
         "conversions": 5.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 51,
-        "totalUsers": 41,
-        "pageViews": 113,
+        "sessions": 49,
+        "totalUsers": 40,
+        "pageViews": 108,
         "conversions": 2.0
       },
       "daily": [
-        {
-          "date": "20261119",
-          "sessions": 2,
-          "users": 2,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
         {
           "date": "20261120",
           "sessions": 3,
@@ -241,17 +234,17 @@
         },
         {
           "date": "20261219",
-          "sessions": 2,
-          "users": 2,
-          "pageViews": 4,
+          "sessions": 6,
+          "users": 5,
+          "pageViews": 9,
           "conversions": 2.0
         }
       ],
       "sources": [
         {
           "channel": "Organic Search",
-          "sessions": 81,
-          "users": 63
+          "sessions": 84,
+          "users": 64
         },
         {
           "channel": "Direct",
@@ -260,8 +253,8 @@
         },
         {
           "channel": "AI Assistant",
-          "sessions": 22,
-          "users": 19
+          "sessions": 21,
+          "users": 18
         },
         {
           "channel": "Unassigned",
@@ -276,19 +269,19 @@
       "property_id": "561840336",
       "category": "leadgen",
       "overview": {
-        "sessions": 76,
-        "totalUsers": 70,
-        "newUsers": 75,
-        "bounceRate": 0.8157894736842105,
-        "avgSessionDuration": 103.08281735526315,
-        "pageViews": 91,
+        "sessions": 77,
+        "totalUsers": 71,
+        "newUsers": 76,
+        "bounceRate": 0.8181818181818182,
+        "avgSessionDuration": 101.74407946753246,
+        "pageViews": 92,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 4,
-        "totalUsers": 4,
-        "pageViews": 5,
+        "sessions": 5,
+        "totalUsers": 5,
+        "pageViews": 6,
         "conversions": 0.0
       },
       "daily": [
@@ -417,6 +410,13 @@
           "users": 1,
           "pageViews": 1,
           "conversions": 0.0
+        },
+        {
+          "date": "20261220",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
@@ -427,8 +427,8 @@
         },
         {
           "channel": "Referral",
-          "sessions": 4,
-          "users": 2
+          "sessions": 5,
+          "users": 3
         },
         {
           "channel": "Unassigned",
@@ -443,29 +443,22 @@
       "property_id": "511361257",
       "category": "content",
       "overview": {
-        "sessions": 55,
-        "totalUsers": 48,
-        "newUsers": 46,
-        "bounceRate": 0.5818181818181818,
-        "avgSessionDuration": 101.86478365454545,
-        "pageViews": 99,
+        "sessions": 51,
+        "totalUsers": 45,
+        "newUsers": 43,
+        "bounceRate": 0.6078431372549019,
+        "avgSessionDuration": 109.4459672745098,
+        "pageViews": 83,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 9,
-        "totalUsers": 8,
-        "pageViews": 9,
+        "sessions": 11,
+        "totalUsers": 10,
+        "pageViews": 12,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261119",
-          "sessions": 7,
-          "users": 6,
-          "pageViews": 20,
-          "conversions": 0.0
-        },
         {
           "date": "20261120",
           "sessions": 1,
@@ -608,27 +601,27 @@
         },
         {
           "date": "20261219",
-          "sessions": 2,
-          "users": 1,
-          "pageViews": 2,
+          "sessions": 5,
+          "users": 4,
+          "pageViews": 6,
           "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 39,
-          "users": 36
+          "sessions": 34,
+          "users": 31
         },
         {
           "channel": "Organic Search",
-          "sessions": 12,
-          "users": 8
+          "sessions": 10,
+          "users": 7
         },
         {
           "channel": "AI Assistant",
-          "sessions": 2,
-          "users": 2
+          "sessions": 5,
+          "users": 5
         },
         {
           "channel": "Organic Social",
@@ -648,19 +641,19 @@
       "property_id": "530284583",
       "category": "leadgen",
       "overview": {
-        "sessions": 26,
-        "totalUsers": 26,
-        "newUsers": 24,
-        "bounceRate": 0.7307692307692307,
-        "avgSessionDuration": 2.6219886923076925,
-        "pageViews": 24,
+        "sessions": 32,
+        "totalUsers": 32,
+        "newUsers": 30,
+        "bounceRate": 0.78125,
+        "avgSessionDuration": 2.2710055625,
+        "pageViews": 30,
         "conversions": 4.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 5,
-        "totalUsers": 5,
-        "pageViews": 5,
+        "sessions": 10,
+        "totalUsers": 10,
+        "pageViews": 10,
         "conversions": 0.0
       },
       "daily": [
@@ -782,13 +775,27 @@
           "users": 2,
           "pageViews": 2,
           "conversions": 0.0
+        },
+        {
+          "date": "20261219",
+          "sessions": 5,
+          "users": 5,
+          "pageViews": 5,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261220",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 22,
-          "users": 22
+          "sessions": 28,
+          "users": 28
         },
         {
           "channel": "Organic Search",
@@ -928,6 +935,167 @@
       ]
     },
     {
+      "domain": "sheskates.cz",
+      "name": "SheSkates",
+      "property_id": "540216883",
+      "category": "ecommerce",
+      "overview": {
+        "sessions": 10,
+        "totalUsers": 10,
+        "newUsers": 10,
+        "bounceRate": 0.1,
+        "avgSessionDuration": 31.882452,
+        "pageViews": 19,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 7,
+        "totalUsers": 7,
+        "pageViews": 14,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261121",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261219",
+          "sessions": 7,
+          "users": 7,
+          "pageViews": 14,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 10,
+          "users": 10
+        }
+      ]
+    },
+    {
+      "domain": "webybudoucnosti.cz",
+      "name": "webybudoucnosti.cz",
+      "property_id": "552512090",
+      "category": "leadgen",
+      "overview": {
+        "sessions": 10,
+        "totalUsers": 10,
+        "newUsers": 10,
+        "bounceRate": 0.9,
+        "avgSessionDuration": 4.6157419,
+        "pageViews": 10,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 7,
+        "totalUsers": 7,
+        "pageViews": 7,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261121",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261125",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261126",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261219",
+          "sessions": 7,
+          "users": 7,
+          "pageViews": 7,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 10,
+          "users": 10
+        }
+      ]
+    },
+    {
+      "domain": "kauzatjkrupka.cz",
+      "name": "kauzatjkrupka.cz",
+      "property_id": "549124961",
+      "category": "content",
+      "overview": {
+        "sessions": 8,
+        "totalUsers": 8,
+        "newUsers": 8,
+        "bounceRate": 1.0,
+        "avgSessionDuration": 0.779659875,
+        "pageViews": 8,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 8,
+        "totalUsers": 8,
+        "pageViews": 8,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261219",
+          "sessions": 8,
+          "users": 8,
+          "pageViews": 8,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 8,
+          "users": 8
+        },
+        {
+          "channel": "Unassigned",
+          "sessions": 1,
+          "users": 1
+        }
+      ]
+    },
+    {
       "domain": "ninja-tyden.cz",
       "name": "Ninja Týden",
       "property_id": "539768933",
@@ -976,110 +1144,6 @@
           "channel": "Direct",
           "sessions": 7,
           "users": 7
-        }
-      ]
-    },
-    {
-      "domain": "sheskates.cz",
-      "name": "SheSkates",
-      "property_id": "540216883",
-      "category": "ecommerce",
-      "overview": {
-        "sessions": 3,
-        "totalUsers": 3,
-        "newUsers": 3,
-        "bounceRate": 0.3333333333333333,
-        "avgSessionDuration": 2.737705666666667,
-        "pageViews": 5,
-        "conversions": 0.0,
-        "revenue": 0.0
-      },
-      "last7": {
-        "sessions": 0,
-        "totalUsers": 0,
-        "pageViews": 0,
-        "conversions": 0.0
-      },
-      "daily": [
-        {
-          "date": "20261121",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261125",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261126",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        }
-      ],
-      "sources": [
-        {
-          "channel": "Direct",
-          "sessions": 3,
-          "users": 3
-        }
-      ]
-    },
-    {
-      "domain": "webybudoucnosti.cz",
-      "name": "webybudoucnosti.cz",
-      "property_id": "552512090",
-      "category": "leadgen",
-      "overview": {
-        "sessions": 3,
-        "totalUsers": 3,
-        "newUsers": 3,
-        "bounceRate": 1.0,
-        "avgSessionDuration": 0.849497,
-        "pageViews": 3,
-        "conversions": 0.0,
-        "revenue": 0.0
-      },
-      "last7": {
-        "sessions": 0,
-        "totalUsers": 0,
-        "pageViews": 0,
-        "conversions": 0.0
-      },
-      "daily": [
-        {
-          "date": "20261121",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261125",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261126",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        }
-      ],
-      "sources": [
-        {
-          "channel": "Direct",
-          "sessions": 3,
-          "users": 3
         }
       ]
     },
@@ -1138,30 +1202,6 @@
       "name": "dousa-elektro.cz",
       "property_id": "535620018",
       "category": "ecommerce",
-      "overview": {
-        "sessions": 0,
-        "totalUsers": 0,
-        "newUsers": 0,
-        "bounceRate": 0.0,
-        "avgSessionDuration": 0.0,
-        "pageViews": 0,
-        "conversions": 0.0,
-        "revenue": 0.0
-      },
-      "last7": {
-        "sessions": 0,
-        "totalUsers": 0,
-        "pageViews": 0,
-        "conversions": 0.0
-      },
-      "daily": [],
-      "sources": []
-    },
-    {
-      "domain": "kauzatjkrupka.cz",
-      "name": "kauzatjkrupka.cz",
-      "property_id": "549124961",
-      "category": "content",
       "overview": {
         "sessions": 0,
         "totalUsers": 0,
