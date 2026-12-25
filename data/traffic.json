@@ -1,6 +1,6 @@
 {
   "schema": "majlajf-traffic/v1",
-  "updated_at": "2026-12-24T08:10:50+01:00",
+  "updated_at": "2026-12-25T08:11:06+01:00",
   "windows": {
     "overview_days": 30,
     "short_days": 7
@@ -13,29 +13,22 @@
       "property_id": "552474189",
       "category": "service",
       "overview": {
-        "sessions": 159,
-        "totalUsers": 139,
-        "newUsers": 143,
-        "bounceRate": 0.5220125786163522,
-        "avgSessionDuration": 99.73172218238994,
-        "pageViews": 305,
+        "sessions": 157,
+        "totalUsers": 137,
+        "newUsers": 142,
+        "bounceRate": 0.5286624203821656,
+        "avgSessionDuration": 90.23991989808918,
+        "pageViews": 298,
         "conversions": 5.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 31,
-        "totalUsers": 28,
-        "pageViews": 49,
+        "sessions": 26,
+        "totalUsers": 24,
+        "pageViews": 38,
         "conversions": 2.0
       },
       "daily": [
-        {
-          "date": "20261124",
-          "sessions": 4,
-          "users": 4,
-          "pageViews": 11,
-          "conversions": 0.0
-        },
         {
           "date": "20261125",
           "sessions": 5,
@@ -238,18 +231,25 @@
           "users": 2,
           "pageViews": 2,
           "conversions": 0.0
+        },
+        {
+          "date": "20261224",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 4,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Organic Search",
-          "sessions": 77,
-          "users": 63
+          "sessions": 74,
+          "users": 60
         },
         {
           "channel": "Direct",
-          "sessions": 63,
-          "users": 61
+          "sessions": 64,
+          "users": 62
         },
         {
           "channel": "AI Assistant",
@@ -279,9 +279,9 @@
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 5,
-        "totalUsers": 5,
-        "pageViews": 6,
+        "sessions": 4,
+        "totalUsers": 4,
+        "pageViews": 5,
         "conversions": 0.0
       },
       "daily": [
@@ -450,29 +450,22 @@
       "property_id": "511361257",
       "category": "content",
       "overview": {
-        "sessions": 50,
-        "totalUsers": 44,
-        "newUsers": 44,
-        "bounceRate": 0.58,
-        "avgSessionDuration": 131.53984667999998,
-        "pageViews": 90,
+        "sessions": 48,
+        "totalUsers": 42,
+        "newUsers": 42,
+        "bounceRate": 0.5416666666666666,
+        "avgSessionDuration": 137.82837797916667,
+        "pageViews": 88,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 12,
-        "totalUsers": 11,
-        "pageViews": 24,
+        "sessions": 14,
+        "totalUsers": 13,
+        "pageViews": 26,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261124",
-          "sessions": 5,
-          "users": 5,
-          "pageViews": 5,
-          "conversions": 0.0
-        },
         {
           "date": "20261126",
           "sessions": 3,
@@ -605,13 +598,20 @@
           "users": 1,
           "pageViews": 4,
           "conversions": 0.0
+        },
+        {
+          "date": "20261224",
+          "sessions": 3,
+          "users": 3,
+          "pageViews": 3,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 29,
-          "users": 26
+          "sessions": 27,
+          "users": 24
         },
         {
           "channel": "AI Assistant",
@@ -636,19 +636,19 @@
       "property_id": "530284583",
       "category": "leadgen",
       "overview": {
-        "sessions": 42,
-        "totalUsers": 42,
-        "newUsers": 40,
-        "bounceRate": 0.7380952380952381,
-        "avgSessionDuration": 1.7463143333333333,
-        "pageViews": 40,
+        "sessions": 43,
+        "totalUsers": 43,
+        "newUsers": 41,
+        "bounceRate": 0.7441860465116279,
+        "avgSessionDuration": 1.7057023720930233,
+        "pageViews": 41,
         "conversions": 8.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 19,
-        "totalUsers": 19,
-        "pageViews": 18,
+        "sessions": 20,
+        "totalUsers": 20,
+        "pageViews": 19,
         "conversions": 4.0
       },
       "daily": [
@@ -784,13 +784,20 @@
           "users": 5,
           "pageViews": 4,
           "conversions": 4.0
+        },
+        {
+          "date": "20261224",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 38,
-          "users": 38
+          "sessions": 39,
+          "users": 39
         },
         {
           "channel": "Organic Search",
