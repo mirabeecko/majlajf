@@ -1,6 +1,6 @@
 {
   "schema": "majlajf-traffic/v1",
-  "updated_at": "2026-12-29T08:11:09+01:00",
+  "updated_at": "2026-12-30T08:10:49+01:00",
   "windows": {
     "overview_days": 30,
     "short_days": 7
@@ -14,28 +14,21 @@
       "category": "service",
       "overview": {
         "sessions": 165,
-        "totalUsers": 141,
-        "newUsers": 144,
-        "bounceRate": 0.5515151515151515,
-        "avgSessionDuration": 93.1035430969697,
-        "pageViews": 306,
+        "totalUsers": 139,
+        "newUsers": 142,
+        "bounceRate": 0.5575757575757576,
+        "avgSessionDuration": 98.22055432121212,
+        "pageViews": 314,
         "conversions": 2.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 34,
-        "totalUsers": 25,
-        "pageViews": 61,
+        "sessions": 37,
+        "totalUsers": 26,
+        "pageViews": 76,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261129",
-          "sessions": 7,
-          "users": 7,
-          "pageViews": 14,
-          "conversions": 0.0
-        },
         {
           "date": "20261130",
           "sessions": 1,
@@ -238,12 +231,19 @@
           "users": 4,
           "pageViews": 12,
           "conversions": 0.0
+        },
+        {
+          "date": "20261229",
+          "sessions": 7,
+          "users": 5,
+          "pageViews": 22,
+          "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Organic Search",
-          "sessions": 71,
+          "sessions": 73,
           "users": 57
         },
         {
@@ -253,8 +253,8 @@
         },
         {
           "channel": "AI Assistant",
-          "sessions": 24,
-          "users": 17
+          "sessions": 22,
+          "users": 15
         },
         {
           "channel": "Unassigned",
@@ -269,29 +269,22 @@
       "property_id": "511361257",
       "category": "content",
       "overview": {
-        "sessions": 56,
-        "totalUsers": 51,
-        "newUsers": 50,
-        "bounceRate": 0.6071428571428571,
-        "avgSessionDuration": 121.35627798214286,
-        "pageViews": 95,
+        "sessions": 57,
+        "totalUsers": 52,
+        "newUsers": 51,
+        "bounceRate": 0.5789473684210527,
+        "avgSessionDuration": 120.42846445614035,
+        "pageViews": 96,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 15,
-        "totalUsers": 15,
-        "pageViews": 18,
+        "sessions": 17,
+        "totalUsers": 17,
+        "pageViews": 20,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261129",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
         {
           "date": "20261130",
           "sessions": 5,
@@ -445,6 +438,13 @@
           "users": 2,
           "pageViews": 2,
           "conversions": 0.0
+        },
+        {
+          "date": "20261229",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
         }
       ],
       "sources": [
@@ -460,8 +460,8 @@
         },
         {
           "channel": "Organic Search",
-          "sessions": 9,
-          "users": 6
+          "sessions": 10,
+          "users": 7
         },
         {
           "channel": "Organic Social",
@@ -470,11 +470,6 @@
         },
         {
           "channel": "Referral",
-          "sessions": 1,
-          "users": 1
-        },
-        {
-          "channel": "Unassigned",
           "sessions": 1,
           "users": 1
         }
@@ -486,12 +481,12 @@
       "property_id": "561840336",
       "category": "leadgen",
       "overview": {
-        "sessions": 51,
-        "totalUsers": 49,
-        "newUsers": 50,
-        "bounceRate": 0.8235294117647058,
-        "avgSessionDuration": 63.34087315686275,
-        "pageViews": 60,
+        "sessions": 47,
+        "totalUsers": 45,
+        "newUsers": 46,
+        "bounceRate": 0.8297872340425532,
+        "avgSessionDuration": 68.501322,
+        "pageViews": 56,
         "conversions": 0.0,
         "revenue": 0.0
       },
@@ -502,13 +497,6 @@
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261129",
-          "sessions": 4,
-          "users": 4,
-          "pageViews": 4,
-          "conversions": 0.0
-        },
         {
           "date": "20261130",
           "sessions": 4,
@@ -639,18 +627,13 @@
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 45,
-          "users": 45
+          "sessions": 42,
+          "users": 42
         },
         {
           "channel": "Referral",
           "sessions": 5,
           "users": 4
-        },
-        {
-          "channel": "Unassigned",
-          "sessions": 1,
-          "users": 1
         }
       ]
     },
@@ -663,26 +646,19 @@
         "sessions": 40,
         "totalUsers": 40,
         "newUsers": 39,
-        "bounceRate": 0.725,
-        "avgSessionDuration": 1.83363005,
+        "bounceRate": 0.75,
+        "avgSessionDuration": 1.6538264750000002,
         "pageViews": 39,
         "conversions": 8.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 8,
-        "totalUsers": 8,
-        "pageViews": 7,
+        "sessions": 9,
+        "totalUsers": 9,
+        "pageViews": 8,
         "conversions": 4.0
       },
       "daily": [
-        {
-          "date": "20261129",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
         {
           "date": "20261130",
           "sessions": 1,
@@ -808,6 +784,13 @@
           "users": 1,
           "pageViews": 1,
           "conversions": 0.0
+        },
+        {
+          "date": "20261229",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
         }
       ],
       "sources": [
@@ -844,9 +827,9 @@
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 2,
-        "totalUsers": 2,
-        "pageViews": 2,
+        "sessions": 1,
+        "totalUsers": 1,
+        "pageViews": 1,
         "conversions": 0.0
       },
       "daily": [
@@ -1101,9 +1084,9 @@
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 3,
-        "totalUsers": 3,
-        "pageViews": 3,
+        "sessions": 0,
+        "totalUsers": 0,
+        "pageViews": 0,
         "conversions": 0.0
       },
       "daily": [
