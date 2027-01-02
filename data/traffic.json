@@ -1,6 +1,6 @@
 {
   "schema": "majlajf-traffic/v1",
-  "updated_at": "2027-01-01T08:10:59+01:00",
+  "updated_at": "2027-01-02T08:10:50+01:00",
   "windows": {
     "overview_days": 30,
     "short_days": 7
@@ -17,25 +17,18 @@
         "totalUsers": 144,
         "newUsers": 147,
         "bounceRate": 0.5588235294117647,
-        "avgSessionDuration": 97.94477972941176,
-        "pageViews": 320,
+        "avgSessionDuration": 97.55750505882354,
+        "pageViews": 323,
         "conversions": 2.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 42,
+        "sessions": 40,
         "totalUsers": 31,
-        "pageViews": 82,
+        "pageViews": 83,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261202",
-          "sessions": 3,
-          "users": 3,
-          "pageViews": 6,
-          "conversions": 0.0
-        },
         {
           "date": "20261203",
           "sessions": 7,
@@ -241,17 +234,17 @@
         },
         {
           "date": "20270101",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 4,
+          "sessions": 4,
+          "users": 4,
+          "pageViews": 13,
           "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Organic Search",
-          "sessions": 75,
-          "users": 59
+          "sessions": 74,
+          "users": 58
         },
         {
           "channel": "Direct",
@@ -260,8 +253,8 @@
         },
         {
           "channel": "AI Assistant",
-          "sessions": 23,
-          "users": 16
+          "sessions": 24,
+          "users": 17
         },
         {
           "channel": "Unassigned",
@@ -276,29 +269,22 @@
       "property_id": "511361257",
       "category": "content",
       "overview": {
-        "sessions": 80,
-        "totalUsers": 72,
-        "newUsers": 72,
-        "bounceRate": 0.6375,
-        "avgSessionDuration": 77.81906965,
-        "pageViews": 137,
+        "sessions": 89,
+        "totalUsers": 81,
+        "newUsers": 81,
+        "bounceRate": 0.6853932584269663,
+        "avgSessionDuration": 70.75354913483146,
+        "pageViews": 146,
         "conversions": 0.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 43,
-        "totalUsers": 39,
-        "pageViews": 83,
+        "sessions": 54,
+        "totalUsers": 50,
+        "pageViews": 96,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261202",
-          "sessions": 4,
-          "users": 4,
-          "pageViews": 6,
-          "conversions": 0.0
-        },
         {
           "date": "20261203",
           "sessions": 3,
@@ -455,17 +441,17 @@
         },
         {
           "date": "20270101",
-          "sessions": 7,
-          "users": 7,
-          "pageViews": 7,
+          "sessions": 20,
+          "users": 20,
+          "pageViews": 22,
           "conversions": 0.0
         }
       ],
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 48,
-          "users": 44
+          "sessions": 56,
+          "users": 52
         },
         {
           "channel": "Organic Search",
@@ -474,8 +460,8 @@
         },
         {
           "channel": "AI Assistant",
-          "sessions": 13,
-          "users": 13
+          "sessions": 14,
+          "users": 14
         },
         {
           "channel": "Organic Social",
@@ -495,182 +481,27 @@
       ]
     },
     {
-      "domain": "kitekomarka.cz",
-      "name": "Kite Komárka",
-      "property_id": "561840336",
-      "category": "leadgen",
-      "overview": {
-        "sessions": 40,
-        "totalUsers": 39,
-        "newUsers": 40,
-        "bounceRate": 0.85,
-        "avgSessionDuration": 13.888962000000001,
-        "pageViews": 44,
-        "conversions": 0.0,
-        "revenue": 0.0
-      },
-      "last7": {
-        "sessions": 9,
-        "totalUsers": 9,
-        "pageViews": 10,
-        "conversions": 0.0
-      },
-      "daily": [
-        {
-          "date": "20261202",
-          "sessions": 17,
-          "users": 17,
-          "pageViews": 18,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261204",
-          "sessions": 2,
-          "users": 2,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261205",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261206",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261207",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261209",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261213",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261215",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261216",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261217",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261220",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261221",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261223",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261224",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 1,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261227",
-          "sessions": 1,
-          "users": 1,
-          "pageViews": 2,
-          "conversions": 0.0
-        },
-        {
-          "date": "20261228",
-          "sessions": 8,
-          "users": 8,
-          "pageViews": 8,
-          "conversions": 0.0
-        }
-      ],
-      "sources": [
-        {
-          "channel": "Direct",
-          "sessions": 36,
-          "users": 36
-        },
-        {
-          "channel": "Referral",
-          "sessions": 4,
-          "users": 3
-        }
-      ]
-    },
-    {
       "domain": "webdo24.cz",
       "name": "WebDo24",
       "property_id": "530284583",
       "category": "leadgen",
       "overview": {
-        "sessions": 38,
-        "totalUsers": 38,
-        "newUsers": 37,
-        "bounceRate": 0.7368421052631579,
-        "avgSessionDuration": 1.7424165,
-        "pageViews": 37,
+        "sessions": 35,
+        "totalUsers": 35,
+        "newUsers": 34,
+        "bounceRate": 0.7142857142857143,
+        "avgSessionDuration": 1.7595938285714288,
+        "pageViews": 34,
         "conversions": 8.0,
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 4,
-        "totalUsers": 4,
-        "pageViews": 4,
+        "sessions": 3,
+        "totalUsers": 3,
+        "pageViews": 3,
         "conversions": 0.0
       },
       "daily": [
-        {
-          "date": "20261202",
-          "sessions": 3,
-          "users": 3,
-          "pageViews": 3,
-          "conversions": 0.0
-        },
         {
           "date": "20261203",
           "sessions": 1,
@@ -794,18 +625,159 @@
       "sources": [
         {
           "channel": "Direct",
-          "sessions": 35,
-          "users": 35
+          "sessions": 33,
+          "users": 33
         },
         {
           "channel": "Organic Search",
-          "sessions": 2,
-          "users": 2
+          "sessions": 1,
+          "users": 1
         },
         {
           "channel": "Unassigned",
           "sessions": 1,
           "users": 1
+        }
+      ]
+    },
+    {
+      "domain": "kitekomarka.cz",
+      "name": "Kite Komárka",
+      "property_id": "561840336",
+      "category": "leadgen",
+      "overview": {
+        "sessions": 23,
+        "totalUsers": 22,
+        "newUsers": 22,
+        "bounceRate": 0.782608695652174,
+        "avgSessionDuration": 23.721020826086956,
+        "pageViews": 26,
+        "conversions": 0.0,
+        "revenue": 0.0
+      },
+      "last7": {
+        "sessions": 9,
+        "totalUsers": 9,
+        "pageViews": 10,
+        "conversions": 0.0
+      },
+      "daily": [
+        {
+          "date": "20261204",
+          "sessions": 2,
+          "users": 2,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261205",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261206",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261207",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261209",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261213",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261215",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261216",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261217",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261220",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261221",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261223",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261224",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 1,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261227",
+          "sessions": 1,
+          "users": 1,
+          "pageViews": 2,
+          "conversions": 0.0
+        },
+        {
+          "date": "20261228",
+          "sessions": 8,
+          "users": 8,
+          "pageViews": 8,
+          "conversions": 0.0
+        }
+      ],
+      "sources": [
+        {
+          "channel": "Direct",
+          "sessions": 19,
+          "users": 19
+        },
+        {
+          "channel": "Referral",
+          "sessions": 4,
+          "users": 3
         }
       ]
     },
@@ -1082,9 +1054,9 @@
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 4,
-        "totalUsers": 4,
-        "pageViews": 6,
+        "sessions": 2,
+        "totalUsers": 2,
+        "pageViews": 4,
         "conversions": 0.0
       },
       "daily": [
@@ -1148,9 +1120,9 @@
         "revenue": 0.0
       },
       "last7": {
-        "sessions": 3,
-        "totalUsers": 3,
-        "pageViews": 3,
+        "sessions": 2,
+        "totalUsers": 2,
+        "pageViews": 2,
         "conversions": 0.0
       },
       "daily": [
